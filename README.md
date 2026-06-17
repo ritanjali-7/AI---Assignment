@@ -37,7 +37,7 @@ HMM.py
 
 ## HMM Output
 
-![HMM Output](Output-Screenshots/HMM.png)
+![HMM Output](HMM.png)
 
 
 
@@ -67,7 +67,7 @@ alpha-beta.py
 
 ## Alpha-Beta Pruning Output
 
-![Alpha Beta Output](Output-Screenshots/alpha-beta.png)
+![Alpha Beta Output](alpha-beta.png)
 
 
 
@@ -94,7 +94,7 @@ tic-tac-toe.py
 
 ## Tic-Tac-Toe Output
 
-![Tic Tac Toe Output](Output-Screenshots/tic-tac-toe.png)
+![Tic Tac Toe Output](tic-tac-toe.png)
 
 
 
